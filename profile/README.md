@@ -1,6 +1,6 @@
-# 3Rings Capital GitHub Repository
+# 3Rings GitHub Repository
 
-Welcome to the 3Rings Capital GitHub organization! This repository contains our private projects, tools, and resources. We are building the future of finance with AI-native financial stakcs for businesses to automate bookkeeping, cashflow, forecasting, and access working capital- everything you need for growth.
+Welcome to the 3Rings GitHub organization! This repository contains our private projects, tools, and resources. We are building the future of finance with AI-native financial stacks for businesses to automate bookkeeping, cashflow, forecasting, and access working capital- everything you need for growth.
 
 ## Table of Contents
 - [About Us](#about-us)
@@ -49,14 +49,14 @@ Follow these steps to get your development environment set up:
 2. Install dependencies:
 
    ```bash
-   yarn install
+   pnpm install
    
 3. Run Application:
 
    ```bash
-   yarn start
+   pnpm run start
 
 4. Run Test:
 
    ```bash
-   yarn test 
+   pnpm test 
